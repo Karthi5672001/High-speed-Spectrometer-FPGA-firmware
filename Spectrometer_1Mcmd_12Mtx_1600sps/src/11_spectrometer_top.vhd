@@ -258,7 +258,7 @@ architecture rtl of spectrometer_top is
     -- for the RAM write-enable demux. capture_sel is quasi-static: it
     -- changes only after a capture completes (ram_we = '0'), and the
     -- next capture's first write is at least one integration time
-    -- (≥10 us = 50 detector clocks) later, so the synchronized select
+    -- (â‰¥10 us = 50 detector clocks) later, so the synchronized select
     -- has long settled before it is ever used.
     signal capture_sel_data_meta :
         std_logic := '0';
@@ -441,6 +441,7 @@ begin
         buf_command_counts(1) when tx_sel_sync = '1'
         else buf_command_counts(0);
 
+    -- Clocking Wizard: 12 MHz in, 10 MHz (sys) + 60 MHz (fast) out.
     U_PLL : pll
         port map (
             clk_out1 => sys_clk,
@@ -450,6 +451,7 @@ begin
             clk_in1  => GCLK
         );
 
+    -- Per-domain reset release (async assert, sync deassert).
     U_SYS_RESET : entity work.reset_sync
         port map (
             clock       => sys_clk,
@@ -464,6 +466,7 @@ begin
             reset_out   => fast_reset
         );
 
+    -- Command receiver: 1 Mbaud (60 clocks/bit) on the 60 MHz fast clock.
     U_UART_RX : entity work.uart_rx
         generic map (
             CLKS_PER_BIT => COMMAND_CLKS_PER_BIT
@@ -477,6 +480,7 @@ begin
             framing_error => rx_error_fast
         );
 
+    -- Reconstruct 8-byte command packets (fast domain).
     U_COMMAND_DECODER : entity work.command_decoder
         generic map (
             TIMEOUT_CYCLES => FAST_CLOCK_HZ / 100
@@ -489,6 +493,7 @@ begin
             command_out => command_fast
         );
 
+    -- Request/acknowledge mailbox: 60 MHz command -> 10 MHz sys domain.
     U_COMMAND_CDC : entity work.command_cdc
         port map (
             source_clock        => fast_clk,
@@ -500,6 +505,7 @@ begin
             destination_command => command_sys
         );
 
+    -- Apply commands (10 MHz): run control, integration, test mode.
     U_COMMAND_CONTROLLER : entity work.command_controller
         port map (
             clock              => sys_clk,
@@ -513,11 +519,13 @@ begin
             command_pulse      => command_pulse
         );
 
+    -- ADC bit ordering: GPIO3 = D0 (LSB) .. GPIO14 = D11 (MSB).
     adc_bus <=
         GPIO14 & GPIO13 & GPIO12 & GPIO11 &
         GPIO10 & GPIO9  & GPIO8  & GPIO7  &
         GPIO6  & GPIO5  & GPIO4  & GPIO3;
 
+    -- Detector/ADC interface and capture into the spectrum RAM write port.
     U_DETECTOR_CAPTURE : entity work.detector_capture
         port map (
             sys_clock         => sys_clk,
@@ -537,6 +545,7 @@ begin
             ram_data          => ram_write_data
         );
 
+    -- Ping-pong buffer 0 (Port A: detector writes; Port B: frame reads).
     U_SPECTRUM_RAM_0 : blk_mem_gen_0
         port map (
             clka  => GPIO36,
@@ -554,6 +563,7 @@ begin
             doutb => ram_read_data_0
         );
 
+    -- Ping-pong buffer 1 (identical configuration).
     U_SPECTRUM_RAM_1 : blk_mem_gen_1
         port map (
             clka  => GPIO36,
@@ -571,6 +581,7 @@ begin
             doutb => ram_read_data_1
         );
 
+    -- Build/transmit one 600-byte frame from the selected buffer.
     U_FRAME_TRANSMITTER : entity work.frame_transmitter
         port map (
             clock              => fast_clk,
@@ -587,6 +598,7 @@ begin
             tx_ready           => frame_tx_ready
         );
 
+    -- Spectrum transmitter on the 60 MHz fast clock (baud per version config).
     U_UART_TX : entity work.uart_tx
         generic map (
             CLKS_PER_BIT   => FAST_CLKS_PER_BIT,

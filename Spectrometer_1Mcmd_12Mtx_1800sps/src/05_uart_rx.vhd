@@ -96,9 +96,11 @@ begin
     UART_RECEIVER : process(clock)
     begin
         if rising_edge(clock) then
+            -- Two-flop synchronizer for the asynchronous RX input.
             rx_meta <= rx;
             rx_sync <= rx_meta;
 
+            -- valid / framing_error are one-cycle pulses (default low).
             valid         <= '0';
             framing_error <= '0';
 
@@ -110,12 +112,16 @@ begin
                 data           <= (others => '0');
             else
                 case state is
+                    -- Idle high; a low level starts start-bit validation,
+                    -- waiting half a bit period to sample at its centre.
                     when IDLE =>
                         if rx_sync = '0' then
                             clock_count <= (CLKS_PER_BIT / 2) - 1;
                             state       <= START_BIT;
                         end if;
 
+                    -- Centre of the start bit: still low = genuine start;
+                    -- high = glitch, return to idle.
                     when START_BIT =>
                         if clock_count = 0 then
                             if rx_sync = '0' then
@@ -129,6 +135,7 @@ begin
                             clock_count <= clock_count - 1;
                         end if;
 
+                    -- Sample each data bit at its centre, LSB first.
                     when DATA_BITS =>
                         if clock_count = 0 then
                             shift_register(bit_index) <= rx_sync;
@@ -143,6 +150,7 @@ begin
                             clock_count <= clock_count - 1;
                         end if;
 
+                    -- Stop-bit centre: high = valid byte, low = framing error.
                     when STOP_BIT =>
                         if clock_count = 0 then
                             if rx_sync = '1' then

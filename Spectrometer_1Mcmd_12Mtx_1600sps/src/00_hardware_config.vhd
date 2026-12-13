@@ -72,6 +72,7 @@ package hardware_config is
     constant START_HIGH_COMPENSATION : natural := 48;
     constant START_LOW_COUNTS        : natural := 1000;
 
+    -- Acquisition scheduler target (1600 spectra/s in this version).
     constant TARGET_SPECTRA_PER_SECOND : positive := 1600;
     constant TARGET_FRAME_PERIOD_CYCLES : positive :=
         SYSTEM_CLOCK_HZ / TARGET_SPECTRA_PER_SECOND;

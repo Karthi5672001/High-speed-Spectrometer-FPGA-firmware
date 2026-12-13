@@ -1,3 +1,16 @@
+-------------------------------------------------------------------------------
+-- FILE: tb_frame_transmitter.vhd
+--
+-- PURPOSE:
+--   Unit test for frame_transmitter.vhd at the byte interface
+--   (tx_ready held at '1'): two consecutive 600-byte frames are generated
+--   from a ramp-filled RAM model and checked byte for byte -- sync marker,
+--   protocol version, remaining length 596, sequence (0 then 1),
+--   integration/command metadata, pixel count 288, first/last pixels,
+--   and CRC-16/CCITT-FALSE independently recomputed for every frame.
+--   The gated-ready handshake used with the real uart_tx is covered by
+--   tb_python_cosim at full-system level.
+-------------------------------------------------------------------------------
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
@@ -39,6 +52,8 @@ begin
             tx_data => tx_data, tx_valid => tx_valid, tx_ready => tx_ready
         );
 
+    -- Behavioral synchronous RAM read model (1-cycle read latency,
+    -- matching the block-RAM Port-B behaviour the state machine expects).
     RAM_MODEL : process(clk)
     begin
         if rising_edge(clk) then
@@ -46,6 +61,7 @@ begin
         end if;
     end process;
 
+    -- Capture every accepted byte into the frame buffer(s).
     BYTE_MONITOR : process(clk)
     begin
         if rising_edge(clk) then

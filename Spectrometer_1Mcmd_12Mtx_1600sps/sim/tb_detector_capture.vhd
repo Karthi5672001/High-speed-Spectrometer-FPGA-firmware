@@ -1,3 +1,17 @@
+-------------------------------------------------------------------------------
+-- FILE: tb_detector_capture.vhd
+--
+-- PURPOSE:
+--   Unit test for detector_capture.vhd in deterministic ramp test mode
+--   ("01"): one start pulse must produce exactly PIXEL_COUNT (288) RAM
+--   writes, addresses 0..287 in order, data equal to the ramp value
+--   (sample index), followed by done_pulse and busy deassertion.
+--
+-- CLOCKS:
+--   sys_clock  = 10 MHz (100 ns)  -- integration/control domain
+--   data_clock =  5 MHz (200 ns)  -- returned detector clock domain,
+--                                  -- also the RAM Port-A write clock
+-------------------------------------------------------------------------------
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
@@ -34,6 +48,7 @@ begin
             ram_we => ram_we, ram_addr => ram_addr, ram_data => ram_data
         );
 
+    -- Address/data monitor: every RAM write must be the next ramp pixel.
     WRITE_MONITOR : process(data_clock)
     begin
         if rising_edge(data_clock) then
@@ -45,6 +60,8 @@ begin
         end if;
     end process;
 
+    -- Stimulus: reset, pulse start for one sys clock, then wait (bounded)
+    -- for done_pulse and check the final state.
     STIMULUS : process
         variable done_seen : boolean := false;
     begin

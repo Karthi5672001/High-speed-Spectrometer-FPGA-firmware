@@ -46,6 +46,8 @@ begin
         );
 
     STIMULUS : process
+        -- Drive one complete command for one clock and check that the
+        -- one-cycle command_pulse is generated.
         procedure issue_command(
             constant command_id_value : in std_logic_vector(15 downto 0);
             constant data_value : in std_logic_vector(31 downto 0)) is

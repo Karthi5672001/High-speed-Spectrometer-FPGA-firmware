@@ -28,6 +28,7 @@ begin
         generic map (TIMEOUT_CYCLES => 100)
         port map (clock => clk, reset => reset, byte_in => b, byte_valid => bv, command_out => cmd);
 
+    -- Latch the decoded command when its one-cycle valid pulse appears.
     MONITOR : process(clk)
     begin
         if rising_edge(clk) then
@@ -39,6 +40,7 @@ begin
         end if;
     end process;
 
+    -- Drive one byte with a one-clock byte_valid pulse (byte-level interface).
     STIMULUS : process
         procedure send_byte(constant value : in std_logic_vector(7 downto 0)) is
         begin

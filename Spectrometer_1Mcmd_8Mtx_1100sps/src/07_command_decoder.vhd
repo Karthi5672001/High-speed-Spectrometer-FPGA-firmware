@@ -117,6 +117,10 @@ begin
             elsif byte_valid = '1' then
                 timeout_count <= 0;
 
+                -- Byte-position state machine for the 8-byte packet
+                -- EF 00 CMD_H CMD_L DATA(3..0). Any mismatched header
+                -- byte quietly restarts the search (no error output:
+                -- command validity is decided by complete packets).
                 case byte_index is
                     when 0 =>
                         if byte_in = x"EF" then
@@ -134,6 +138,8 @@ begin
                         end if;
 
                     when others =>
+                        -- Shift the new byte into the 48-bit payload
+                        -- register (command ID + 32-bit data).
                         next_payload :=
                             payload(39 downto 0) & byte_in;
 
@@ -154,6 +160,8 @@ begin
                 end case;
 
             elsif byte_index /= 0 then
+                -- Partial packet: discard it if the inter-byte timeout
+                -- expires (host stalled or bytes were lost).
                 if timeout_count = TIMEOUT_CYCLES - 1 then
                     byte_index    <= 0;
                     timeout_count <= 0;

@@ -197,6 +197,7 @@ begin
 
     STIMULUS : process
 
+        -- Send one 8-N-1 byte at COMMAND_BIT_PERIOD (1 Mbaud), LSB first.
         procedure send_uart_byte (
             constant byte_value :
                 in std_logic_vector(7 downto 0)
@@ -220,6 +221,7 @@ begin
         end procedure send_uart_byte;
 
 
+        -- Send a complete 8-byte EF 00 ... command packet.
         procedure send_command_packet (
             constant command_id :
                 in std_logic_vector(15 downto 0);

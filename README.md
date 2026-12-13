@@ -345,3 +345,34 @@ Additional version folders:
 
 Each folder is self-contained (sources, testbenches, constraints, IP, host scripts,
 build/regression scripts, reports, test logs, prebuilt bitstreams and its own BUILD_REPORT.md).
+
+---
+
+## Versions and status (updated 2026-12-13)
+
+| Folder | Spectrum baud | Scheduler | Buffering | Status |
+|---|---|---|---|---|
+| *(repository root)* | 6 Mbaud | 900 spectra/s | ping-pong | **Hardware-confirmed by the user**; sim 7/7, build clean |
+| `Spectrometer_1Mcmd_6Mtx_150sps/` | 6 Mbaud | 150 spectra/s | sequential, single RAM | Stable baseline; sim 7/7, build clean |
+| `Spectrometer_1Mcmd_8Mtx_1100sps/` | 8 Mbaud (fractional divider) | 1100 spectra/s | ping-pong | Sim 7/7 (1100.0/s), build clean; **hardware test pending** |
+| `Spectrometer_1Mcmd_12Mtx_1600sps/` | 12 Mbaud | 1600 spectra/s | ping-pong | Sim 7/7 (~1600/s), build clean; **hardware test pending** |
+| `Spectrometer_1Mcmd_12Mtx_1800sps/` | 12 Mbaud | 1800 spectra/s | ping-pong | Sim 7/7 (~1800/s), build clean; **hardware test pending** (most fragile rung, ~93% line occupancy) |
+
+The earlier **7.5 Mbaud** experiment was removed: the board’s FT2232HQ
+bridge cannot realise 7.5 Mbaud (see “Why not 7.5 Mbaud?” above), and the
+8 Mbaud fractional version replaces it at the same 1100 spectra/s rate.
+
+All VHDL sources and testbenches in this repository carry file headers and
+inline comments describing purpose, interfaces, clock domains and
+non-obvious logic. Comment-only enhancements were propagated across
+versions after the recorded builds and verified logic-identical by
+token-stream comparison (comments stripped), so the prebuilt bitstreams
+correspond functionally to the sources as committed; a rebuild from these
+sources reproduces the same logic (bitstream bytes may differ with tool run
+metadata). Each version folder’s `BUILD_REPORT.md` records its build
+results and the SHA-256 of its bitstreams as built.
+
+Recommended host handler for every version:
+`host/Spectrometer_handler_3.py` in each folder (defaults already match
+that folder’s baud; threaded reader/writer design so disk activity does
+not stall serial ingestion).
