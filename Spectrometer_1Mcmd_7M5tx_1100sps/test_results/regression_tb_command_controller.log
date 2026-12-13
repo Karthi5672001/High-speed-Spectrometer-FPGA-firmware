@@ -1,3 +1,0 @@
-Time resolution is 1 ps
-Note: tb_command_controller PASSED
-Time: 3100 ns  Iteration: 0  Process: /tb_command_controller/STIMULUS  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_7M5tx_1100sps/sim/tb_command_controller.vhd
