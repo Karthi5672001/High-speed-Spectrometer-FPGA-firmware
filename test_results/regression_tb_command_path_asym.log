@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+Note: tb_command_path_asym PASSED at 1 Mbaud command rate
+Time: 426100 ns  Iteration: 0  Process: /tb_command_path_asym/STIMULUS  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_900sps/sim/tb_command_path_asym.vhd

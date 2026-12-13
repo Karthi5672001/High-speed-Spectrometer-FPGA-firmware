@@ -1,0 +1,49 @@
+# SHA-256 manifest for Spectrometer_1Mcmd_6Mtx_900sps_EXPORT
+# Generated 2026-12-13. Format: sha256  size  relative-path
+# (this manifest file itself is excluded)
+
+c37f132ff3cd486bc86f48b2c706a8bb014e04865bc766f5b324071d47abb7b0       8684  build_1m6m.tcl
+6ae64972702bba187b2870db62d91fb00143c27e937b91061b9de8f38d59ee2a      10875  BUILD_REPORT.md
+a6d3b5b016cfed3c28841d8502ff71ce5137506245f827d2453d99aae0e8d8bf       7584  constrs/Cmod-A7-Master.xdc
+d0223511c1cfca5138402ba3fee5d20a1b2111e7a4313fdf81a72168bc9d50d9      14354  host/Spectrometer_handler_1.py
+2c20bb23df593c84f2da15e74cef0efc41d291e534cbeb11ee987e859eb18e34      28086  host/Spectrometer_handler_3.py
+2c2bd35957622eca81c4c1d5c60097a672ea35afb83164792ec4600784ed1af8      24148  host/spectrometer_host.py
+c5d69896bcbce9c69214ec4dd316790239742759cbb4814e5639aecec7685bc1      25281  ip/blk_mem_gen_0/blk_mem_gen_0.xci
+bcc63c8e23ee1c663d28bb1fb1df92beb20bb608c59b405ad50b93cad22b6d7d      25281  ip/blk_mem_gen_1/blk_mem_gen_1.xci
+5c86e3b2a5f15bb825cb8a5487a4992e784f7a22e818ce4b4a9bebbdd690fc2f      71406  ip/pll/pll.xci
+5645893420e3b1d29297f11aa53836e93428bccbbff38088e7858a8dcd5a3c82       1957  output/build_info.txt
+96bc2afc1ce9874eaf317bf8fe5b63510ca2b37169e51a8791c3f30d61576e09       4895  output/reports/cdc.rpt
+f133ee29c876a8d0818cecadacf912c416c97b06a53f5eea5827ea8e5a499e11       1386  output/reports/drc.rpt
+d39c47777a51c5a5eb7c64a045a2e93cb87d80b6f6d3cb719111cf746acb3a2e       5407  output/reports/methodology.rpt
+07b622aa0a011c9d06430d0169165931632870d0a79a246229b3fd41040bb5ee     115931  output/reports/timing_summary.rpt
+650ea33a077cacbe5f22361041b759f7d9304ed02c81186dcc3e8acc721e43bc    2192012  output/Spectrometer_1Mcmd_6Mtx_900sps.bin
+e1a877d4824719ce3a65b06139e3246f2d7c5471d66ab73f9e0017f897c2a9e4    2192219  output/Spectrometer_1Mcmd_6Mtx_900sps.bit
+17b08ca72bfa1ab56f1a8ddcb39e0156d8fbe55b073f430a3540b8facbb2ae94      17163  README.md
+1b7116eb8487c621d07bdbaf431f02f312d077560e2d3b9a0f962a68164372d4       4278  regression_sim_1m6m.tcl
+27f86ff71c0be840f1cbd247ada5a08e015cd9f5c003fed87796fc74c249e446       9986  sim/tb_command_controller.vhd
+00594bbc78a28eeaed2e20b183f2526361499cc60243709e44c8222dba136de7       2552  sim/tb_command_decoder.vhd
+e01d9b3d8d7623ebe9efcaf52bd19a9ddaa6c590684c90f2ea1fa3960b518e7f      11936  sim/tb_command_path_asym.vhd
+8683af5c9f6f8c0314afd3e731f7f6f7d8560399ad96ea67dfcdd5a84b87f76d       3845  sim/tb_detector_capture.vhd
+3e68a8ed406e9ce0343cc0e85726d5928bfd7e365246ff6831f001b4fab4352b       7640  sim/tb_frame_transmitter.vhd
+a8a34e128e7d575ef62e2235a4ec63025528820fa2eacb055d6f841bfe1bf901      22631  sim/tb_python_cosim.vhd
+abedbccbaba2f55d96eb6d95b1f00b4d0b35b60109b6c8045ecc16ace890789e      11875  sim/tb_uart_loopback.vhd
+e33e9bd2b310274ed8b8fa430cd7b8750f6649eb817fdecc8408b93557c7921c       2809  src/00_hardware_config.vhd
+fdeca97c58314144bf1fd06d98feead22a67e04ba231c5a45305a36495f15bf3       7236  src/01_protocol_config.vhd
+4b90cec7bdf406c97db4c00decead7c562e59dbc8b437165e2cb0f85b9157064      11047  src/02_protocol_types.vhd
+d49f9b482746255acb47a2108fadb8b8e1342e284b2dd065e0a674d9172ff0ec       6367  src/03_crc16_pkg.vhd
+0263e0d70046b932047d43b757d9acc67c4f4ab7a88999339861d03afb3c3c78       7083  src/04_reset_sync.vhd
+1ecae38123f4f9576a907aa25c899cd0d29d7e462d906f6f76bcf3d9e5f3876f       5853  src/05_uart_rx.vhd
+89074ab9e4fd9f0b856b4303a6f11c08dbf56112a8009de9c3f2b89ad8e879e4      14843  src/06_uart_tx.vhd
+8101d31038ab310bb297d6c17921a56ab21fd21d47a1e56a2d854a8419733f66       5790  src/07_command_decoder.vhd
+bf471e5f1da5620788883330bfdcedb3933c979c4314391d87f17c095553228e       5719  src/08_command_controller.vhd
+3d65814af1254c97bb80d303bf81b95296368fb7e05208cdeacd869e2389a890       6638  src/08a_command_cdc.vhd
+a64612db88abbb6212f4a98a80c5ef0bc26d5e4f86b06f0b4e57027b50d26eaa      20936  src/09_detector_capture.vhd
+1657783c69bd4cd302106d93379cc70e7eaa7049d771b091918bf8bc6edbfddc      24321  src/10_frame_transmitter.vhd
+b0c8d456ba609ac58120cead9df7cccd9a85d71872404724279bb5bc8b29d593      28465  src/11_spectrometer_top.vhd
+a32d3f45ab24d8fed56e3f9cf3e20dae921727379580a25e364e840105297427        237  test_results/regression_tb_command_controller.log
+458cb8d4b565cc3bee8c63977a7dfc4a889a1a174c667f8f1412ad5d1162e229        228  test_results/regression_tb_command_decoder.log
+62efa1a98c7cde3b5f44c986a67743b087ad92921861bdb71aeecb4a294ffc09        260  test_results/regression_tb_command_path_asym.log
+697d4a7d5f283727d8867e355982b40b25ff2a8d69e1fd16e7666a3a8f75e2b4        232  test_results/regression_tb_detector_capture.log
+b39cbecb24dddb12c90adbfaafe6584cdedeb80ab05307a70de7f86c9278e2c1        238  test_results/regression_tb_frame_transmitter.log
+826f8178052f8fb93bf5cf0ec106ccf41acd30f9045343c6d7684724c2c97968     142257  test_results/regression_tb_python_cosim.log
+139f5e79627a4d160fdb37f32f1475f83b41877c41e957b4d36512b4e286fe22        250  test_results/regression_tb_uart_loopback.log
