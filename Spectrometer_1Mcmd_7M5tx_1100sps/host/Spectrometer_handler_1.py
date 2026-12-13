@@ -14,7 +14,7 @@ Frame format (protocol version 2):
 
 Sequence per acquisition:
     open at 1 Mbaud -> send 0x5000/0x1000/0x4000 -> flush -> switch the
-    SAME handle to 6 Mbaud -> receive frames -> switch back to 1 Mbaud
+    SAME handle to 7.5 Mbaud -> receive frames -> switch back to 1 Mbaud
     -> send 0x4000 stop.  The port is not closed/reopened between command
     transmission and frame reception (reopen only as an explicit fallback
     if the in-place baud change is rejected by the driver).
@@ -25,12 +25,12 @@ Usage:
 
     python Spectrometer_handler_1.py <port> acquire \
         --integration-us 200 --frames 1000 \
-        --command-baud 1000000 --spectrum-baud 6000000 \
+        --command-baud 1000000 --spectrum-baud 7500000 \
         --expect-ramp --timeout 5
 
     python Spectrometer_handler_1.py <port> sweep \
         --integration-times 25 50 72 125 170 250 375 500 \
-        --frames 100 --command-baud 1000000 --spectrum-baud 6000000 \
+        --frames 100 --command-baud 1000000 --spectrum-baud 7500000 \
         --timeout 5 --csv integration_sweep.csv
 
 Requires: pip install pyserial
@@ -288,7 +288,7 @@ def cmd_sweep(spec, integration_times, frames, timeout_s, csv_path):
 
 def main():
     ap = argparse.ArgumentParser(
-        description="Spectrometer handler (1 Mbaud commands / 6 Mbaud spectra)")
+        description="Spectrometer handler (1 Mbaud commands / 7.5 Mbaud spectra)")
     ap.add_argument("port", help="serial port (e.g. /dev/cu.usbserial-XXXX or COM3)")
     sub = ap.add_subparsers(dest="action", required=True)
 

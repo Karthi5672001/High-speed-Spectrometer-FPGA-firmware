@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Spectrometer_handler_3.py -- robust host handler for the Artix-7
 spectrometer, for the Spectrometer_1Mcmd_7M5tx_1100sps firmware
-(1 Mbaud commands / 6 Mbaud spectra / 900 spectra/s, ping-pong).
+(1 Mbaud commands / 7.5 Mbaud spectra / 1100 spectra/s, ping-pong).
 
 Why this handler exists (vs. Spectrometer_handler_2.py):
 
-  At 900 spectra/s the spectrum stream is 540 kB/s -- 90% of the
-  6 Mbaud line capacity -- and the UART link has no flow control or
+  At 1100 spectra/s the spectrum stream is 660 kB/s -- 90% of the
+  7.5 Mbaud line capacity -- and the UART link has no flow control or
   retransmission. Any pause in the receiving process lets the
   USB-UART bridge FIFO and driver buffers fill and bytes are lost.
   handler_2 pauses the *only* receiving loop to:
@@ -42,9 +42,9 @@ This handler removes those stalls from the receive path:
     thread priority. These are no-ops if unavailable.
 
 IMPORTANT baud note: --spectrum-baud must match the programmed
-firmware. For Spectrometer_1Mcmd_6Mtx_900sps (and _150sps) use
-6000000. (handler_2's example command used 10000000, which cannot
-decode a 6 Mbaud stream.)
+firmware. For Spectrometer_1Mcmd_7M5tx_1100sps use
+7500000. (handler_2's example command used 10000000, which cannot
+decode a 7.5 Mbaud stream.)
 
 Examples:
   python Spectrometer_handler_3.py /dev/cu.usbserial-210328BB24E91 test --mode 1
@@ -609,8 +609,8 @@ def open_csv(path):
 def build_parser():
     p = argparse.ArgumentParser(
         description="Robust handler for the Artix-7 spectrometer "
-                    "(900 spectra/s ping-pong firmware; spectrum "
-                    "baud must match the bitstream, default 6 Mbaud)")
+                    "(1100 spectra/s ping-pong firmware; spectrum "
+                    "baud must match the bitstream, default 7.5 Mbaud)")
     p.add_argument("port", help="Serial device (COM5, /dev/ttyUSB0, "
                                 "/dev/cu.usbserial-...)")
     p.add_argument("action", choices=["start", "stop", "single",

@@ -8,7 +8,7 @@ Commands (host->FPGA, 1 Mbaud, 8-N-1), 8-byte packets:
     0x4001  request exactly one spectrum.
     0x5000  test mode: data bits 1:0 -> 00 real ADC, 01 ramp, 10 frame-varying.
 
-Frames (FPGA->host, 6 Mbaud, 8-N-1), 600 bytes:
+Frames (FPGA->host, 7.5 Mbaud, 8-N-1), 600 bytes:
     0-3    sync A5 5A C3 3C
     4      protocol version (0x02)
     5      status / FEC mode
@@ -408,7 +408,7 @@ class Spectrometer:
 
         total = len(data)
         capacity = self.spec_baud / 10.0        # 8-N-1: 10 bits per byte
-        expected_rate = 1100 * FRAME_LEN         # 900 spectra/s x 600 bytes
+        expected_rate = 1100 * FRAME_LEN         # 1100 spectra/s x 600 bytes
         expected_total = expected_rate * seconds
 
         print("\n--- SERIAL LINK DIAGNOSTIC ---")
