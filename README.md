@@ -338,6 +338,7 @@ Additional version folders:
 
 - `Spectrometer_1Mcmd_6Mtx_150sps/` — stable 150 spectra/s baseline (sequential, single RAM)
 - `Spectrometer_1Mcmd_8Mtx_1100sps/` — **8 Mbaud @ 1100 spectra/s** ping-pong version (fractional TX divider; replaces the earlier 7.5 Mbaud attempt — see note below)
+- `Spectrometer_1Mcmd_12Mtx_1600sps/` — **12 Mbaud @ 1600 spectra/s** ping-pong version (top rung; FT2232H divisor-0 rate)
 
 > **Why not 7.5 Mbaud (or 10 Mbaud)?** The Cmod A7-35T’s USB-UART bridge is an FTDI **FT2232HQ**. In UART mode it is rated to 12 Mbaud, but the FT2232H datasheet states it **does not support 7, 9, 10 or 11 Mbaud**: above 3 Mbaud its baud divider works from a 12 MHz reference with no sub-integer divisors below n=2, leaving only the special cases divisor 1 = **8 Mbaud** and divisor 0 = **12 Mbaud** (plus 6 Mbaud at divisor 2). Drivers only accept a requested rate when an achievable divisor is within ±3%, so 7.5 Mbaud (nearest achievable 8 M at +6.7%) and 10 Mbaud (divisor 1.2, invalid) cannot be realised by the bridge even though the FPGA can generate them exactly. The supported ladder on this board is therefore **6 → 8 → 12 Mbaud**; the 8 Mbaud version uses a fractional (7/8-clock) transmitter divider to hit 8.000 Mbaud exactly from the 60 MHz fast clock.
 
