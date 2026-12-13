@@ -1,0 +1,416 @@
+Time resolution is 1 ps
+Block Memory Generator module tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+Note: tb_python_cosim: phase 1 commands transmitted at 1 Mbaud
+Time: 1240 us  Iteration: 0  Process: /tb_python_cosim/UART_COMMAND_INJECTOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 8125911650, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8125928316, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8125944982, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8125961649, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8125978315, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8125994982, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8126011648, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8126028314, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8126044981, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8126061647, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8126078314, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+blk_mem_gen_v8_4_13 collision detected at time: 8126094980, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 0, B  read address: 0
+Note: tb_python_cosim: ramp frame 0 validated, sequence = 0
+Time: 9203611101 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 14849704067, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849720734, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849737400, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849754066, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849770733, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849787399, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849804066, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849820732, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849837398, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849854065, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849870731, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 14849887398, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 1 validated, sequence = 1
+Time: 15870004437 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 21516514063, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516530730, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516547396, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516564062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516580729, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516597395, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516614062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516630728, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516647394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516664061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516680727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 21516697394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 2 validated, sequence = 2
+Time: 22536797766 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 28182907399, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28182924066, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28182940732, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28182957398, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28182974065, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28182990731, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28183007398, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28183024064, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28183040730, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28183057397, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28183074063, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 28183090730, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 3 validated, sequence = 3
+Time: 29203191102 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 34849700729, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849717395, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849734062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849750728, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849767394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849784061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849800727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849817394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849834060, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849850726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849867393, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 34849884059, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 4 validated, sequence = 4
+Time: 35869984432 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 41516110731, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516127398, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516144064, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516160730, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516177397, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516194063, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516210730, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516227396, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516244062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516260729, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516277395, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 41516294062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 5 validated, sequence = 5
+Time: 42536377768 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 48182904061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48182920727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48182937394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48182954060, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48182970726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48182987393, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48183004059, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48183020726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48183037392, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48183054058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48183070725, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 48183087391, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 6 validated, sequence = 6
+Time: 49203171098 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 54849314063, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849330730, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849347396, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849364062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849380729, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849397395, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849414062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849430728, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849447394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849464061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849480727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 54849497394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 7 validated, sequence = 7
+Time: 55869664432 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 61515907396, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61515924062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61515940729, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61515957395, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61515974062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61515990728, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61516007394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61516024061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61516040727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61516057394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61516074060, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 61516090726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 8 validated, sequence = 8
+Time: 62536257765 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 68182500729, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182517395, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182534062, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182550728, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182567394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182584061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182600727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182617394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182634060, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182650726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182667393, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 68182684059, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 9 validated, sequence = 9
+Time: 69202851098 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 74849110728, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849127394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849144061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849160727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849177394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849194060, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849210726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849227393, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849244059, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849260726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849277392, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 74849294058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 10 validated, sequence = 10
+Time: 75869444430 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 81515704061, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515720727, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515737394, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515754060, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515770726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515787393, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515804059, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515820726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515837392, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515854058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515870725, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 81515887391, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 11 validated, sequence = 11
+Time: 82536037763 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 88182314060, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182330726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182347393, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182364059, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182380726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182397392, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182414058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182430725, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182447391, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182464058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182480724, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 88182497390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 12 validated, sequence = 12
+Time: 89202631096 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 94848907393, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94848924059, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94848940726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94848957392, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94848974058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94848990725, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94849007391, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94849024058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94849040724, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94849057390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94849074057, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 94849090723, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 13 validated, sequence = 13
+Time: 95869224429 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 101515500726, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515517392, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515534058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515550725, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515567391, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515584058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515600724, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515617390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515634057, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515650723, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515667390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 101515684056, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 14 validated, sequence = 14
+Time: 102535817762 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 108182110725, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182127391, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182144058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182160724, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182177390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182194057, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182210723, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182227390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182244056, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182260722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182277389, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 108182294055, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 15 validated, sequence = 15
+Time: 109202411094 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 114848704058, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848720724, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848737390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848754057, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848770723, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848787390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848804056, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848820722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848837389, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848854055, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848870722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 114848887388, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 16 validated, sequence = 16
+Time: 115869004427 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 121515314057, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515330723, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515347390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515364056, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515380722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515397389, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515414055, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515430722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515447388, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515464054, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515480721, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 121515497387, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 17 validated, sequence = 17
+Time: 122535597760 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 128181907390, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128181924056, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128181940722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128181957389, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128181974055, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128181990722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128182007388, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128182024054, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128182040721, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128182057387, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128182074054, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 128182090720, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 18 validated, sequence = 18
+Time: 129202191093 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 134848500722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848517389, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848534055, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848550722, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848567388, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848584054, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848600721, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848617387, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848634054, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848650720, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848667386, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 134848684053, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: ramp frame 19 validated, sequence = 19
+Time: 135868784426 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+Note: tb_python_cosim: phase 2 commands transmitted at 1 Mbaud
+Time: 151188784426 ps  Iteration: 0  Process: /tb_python_cosim/UART_COMMAND_INJECTOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 158132111512, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132128178, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132144845, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132161511, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132178178, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132194844, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132211510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132228177, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132244843, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132261510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132278176, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 158132294842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: varying frame 0 validated, sequence = 20
+Time: 159152411882 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 164798504848, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798521514, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798538181, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798554847, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798571514, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798588180, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798604846, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798621513, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798638179, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798654846, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798671512, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 164798688178, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: varying frame 1 validated, sequence = 21
+Time: 165818805218 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 171465314844, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465331510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465348177, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465364843, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465381510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465398176, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465414842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465431509, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465448175, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465464842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465481508, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 171465498174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: varying frame 2 validated, sequence = 22
+Time: 172485598547 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 178131708180, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131724846, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131741513, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131758179, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131774846, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131791512, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131808178, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131824845, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131841511, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131858178, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131874844, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 178131891510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+Note: tb_python_cosim: varying frame 3 validated, sequence = 23
+Time: 179151991883 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+Note: tb_python_cosim PASSED (24 complete frames validated at 6 Mbaud)
+Time: 179151991883 ps  Iteration: 0  Process: /tb_python_cosim/UART_OUTPUT_MONITOR  File: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/sim/tb_python_cosim.vhd
+blk_mem_gen_v8_4_13 collision detected at time: 184798501510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798518176, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798534842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798551509, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798568175, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798584842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798601508, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798618174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798634841, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798651507, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798668174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 184798684840, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191464911512, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191464928178, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191464944845, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191464961511, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191464978178, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191464994844, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191465011510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191465028177, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191465044843, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191465061510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191465078176, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 191465094842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131704842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131721508, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131738174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131754841, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131771507, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131788174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131804840, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131821506, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131838173, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131854839, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131871506, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 198131888172, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798114844, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798131510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798148177, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798164843, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798181510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798198176, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798214842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798231509, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798248175, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798264842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798281508, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 204798298174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464708177, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464724843, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464741510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464758176, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464774842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464791509, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464808175, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464824842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464841508, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464858174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464874841, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 211464891507, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131301510, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131318176, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131334842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131351509, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131368175, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131384842, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131401508, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131418174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131434841, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131451507, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131468174, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f
+blk_mem_gen_v8_4_13 collision detected at time: 218131484840, Instance: tb_python_cosim.UUT.U_SPECTRUM_RAM.inst.native_mem_module.blk_mem_gen_v8_4_13_inst, A write address: 11f, B  read address: 11f

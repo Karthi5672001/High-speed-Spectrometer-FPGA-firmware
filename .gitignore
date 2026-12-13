@@ -16,7 +16,7 @@ vivado.jou
 
 # Simulation/output byproducts (keep the curated test_results logs)
 *.log
-!test_results/*.log
+!**/test_results/*.log
 spectra.bin
 
 # Python
