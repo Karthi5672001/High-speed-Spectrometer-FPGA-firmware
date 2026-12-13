@@ -1,0 +1,111 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Sun Dec 13 00:57:09 2026
+| Host         : DESKTOP-UFBE86U running 64-bit major release  (build 9200)
+| Command      : report_methodology -file {C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_7M5tx_1100sps/output/reports/methodology.rpt}
+| Design       : spectrometer_top
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Fully Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: impl_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 14
++-----------+----------+--------------------------------------------------------+--------+
+| Rule      | Severity | Description                                            | Checks |
++-----------+----------+--------------------------------------------------------+--------+
+| TIMING-18 | Warning  | Missing input or output delay                          | 12     |
+| XDCC-1    | Warning  | Scoped Clock constraint overwritten with the same name | 1      |
+| XDCC-7    | Warning  | Scoped Clock constraint overwritten on the same source | 1      |
++-----------+----------+--------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on GPIO10 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An input delay is missing on GPIO11 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An input delay is missing on GPIO12 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An input delay is missing on GPIO13 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An input delay is missing on GPIO14 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An input delay is missing on GPIO3 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An input delay is missing on GPIO4 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An input delay is missing on GPIO5 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
+An input delay is missing on GPIO6 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An input delay is missing on GPIO7 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#11 Warning
+Missing input or output delay  
+An input delay is missing on GPIO8 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+TIMING-18#12 Warning
+Missing input or output delay  
+An input delay is missing on GPIO9 relative to the rising and/or falling clock edge(s) of SP_TRG_CLK.
+Related violations: <none>
+
+XDCC-1#1 Warning
+Scoped Clock constraint overwritten with the same name  
+A new clock constraint create_clock overrides a previous scoped clock constraint with the same name. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 83.333 -name GCLK -waveform {0.000 41.667} [get_ports GCLK] (Source: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_7M5tx_1100sps/constrs/Cmod-A7-Master.xdc (Line: 40))
+Previous: create_clock -period 83.333 [get_ports GCLK] (Source: C:/Users/Karthi/Spectrometer 10Mbaud Fix 061226.gen/sources_1/ip/pll/pll.xdc (Line: 53))
+Related violations: <none>
+
+XDCC-7#1 Warning
+Scoped Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous scoped clock constraint defined on the same source. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 83.333 -name GCLK -waveform {0.000 41.667} [get_ports GCLK] (Source: C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_7M5tx_1100sps/constrs/Cmod-A7-Master.xdc (Line: 40))
+Previous: create_clock -period 83.333 [get_ports GCLK] (Source: C:/Users/Karthi/Spectrometer 10Mbaud Fix 061226.gen/sources_1/ip/pll/pll.xdc (Line: 53))
+Related violations: <none>
+
+

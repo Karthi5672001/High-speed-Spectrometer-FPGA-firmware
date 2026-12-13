@@ -328,3 +328,16 @@ MANIFEST_SHA256.txt  SHA-256 + size of every file (regenerate after any edit)
 - The XCI files were copied from the original project; Vivado 2026.1 migrates/
   regenerates their products in place — if your Vivado version differs, let IP
   upgrade run and re-verify timing before trusting a rebuild.
+
+---
+
+## Repository layout
+
+This repository root is the **900 spectra/s** export (6 Mbaud, ping-pong).
+Additional version folders:
+
+- `Spectrometer_1Mcmd_6Mtx_150sps/` — stable 150 spectra/s baseline (sequential, single RAM)
+- `Spectrometer_1Mcmd_7M5tx_1100sps/` — **7.5 Mbaud @ 1100 spectra/s** ping-pong version
+
+Each folder is self-contained (sources, testbenches, constraints, IP, host scripts,
+build/regression scripts, reports, test logs, prebuilt bitstreams and its own BUILD_REPORT.md).

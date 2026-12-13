@@ -1,0 +1,48 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Dec 10 22:47:22 2026
+| Host         : DESKTOP-UFBE86U running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file {C:/Users/Karthi/Vivado FPGA Projects/Spectrometer_1Mcmd_6Mtx_150sps/output/reports/cdc.rpt}
+| Design       : spectrometer_top
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID      Severity  Count  Description
+------  --------  -----  ----------------------------------------------
+CDC-3   Info          2  1-bit synchronized with ASYNC_REG property
+CDC-15  Warning      13  Clock enable controlled CDC structure detected
+
+Source Clock: clk_out1_pll
+Destination Clock: SP_TRG_CLK
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception            Source (From)                              Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -------------------  -----------------------------------------  -------------------------------------
+  1  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[0]/C    U_DETECTOR_CAPTURE/ram_data_reg[0]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[1]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[2]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[3]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[4]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[5]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[6]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[7]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[0]/C    U_DETECTOR_CAPTURE/ram_data_reg[8]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[9]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[10]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[11]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Asynch Clock Groups  U_COMMAND_CONTROLLER/test_mode_reg[1]/C    U_DETECTOR_CAPTURE/ram_data_reg[15]/D
+ 14  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  Asynch Clock Groups  U_DETECTOR_CAPTURE/start_toggle_sys_reg/C  U_DETECTOR_CAPTURE/start_meta_reg/D
+
+Source Clock: SP_TRG_CLK
+Destination Clock: clk_out1_pll
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception            Source (From)                              Destination (To)
+---  -----  --------  ------------------------------------------  -----  -------------------  -----------------------------------------  ----------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  U_DETECTOR_CAPTURE/done_toggle_data_reg/C  U_DETECTOR_CAPTURE/done_meta_reg/D
+
